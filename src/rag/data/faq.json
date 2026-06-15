@@ -1,0 +1,77 @@
+[
+  {
+    "id": "faq_1",
+    "question": "What is the return policy?",
+    "answer": "You can return any product within 14 days of receipt for a full refund, provided it is in its original condition and packaging."
+  },
+  {
+    "id": "faq_2",
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 3-5 business days. Expedited shipping is available for an additional fee and takes 1-2 business days."
+  },
+  {
+    "id": "faq_3",
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship to most countries. International shipping times and costs vary depending on the destination."
+  },
+  {
+    "id": "faq_4",
+    "question": "How do I claim a warranty?",
+    "answer": "To claim a warranty, please contact our support team with your order ID and a description of the issue. We will guide you through the process."
+  },
+    {
+    "id": "faq_5",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, MasterCard, American Express, PayPal, UPI, Net Banking, and major debit cards."
+  },
+  {
+    "id": "faq_6",
+    "question": "Can I cancel my order after placing it?",
+    "answer": "Yes, orders can be canceled before they are shipped. Once shipped, you may need to initiate a return request after delivery."
+  },
+  {
+    "id": "faq_7",
+    "question": "How can I track my order?",
+    "answer": "Once your order is shipped, you will receive a tracking number via email and SMS. You can use it to track your shipment."
+  },
+  {
+    "id": "faq_8",
+    "question": "What should I do if I receive a damaged product?",
+    "answer": "Please contact customer support within 48 hours of delivery and share photos of the damaged product for assistance."
+  },
+  {
+    "id": "faq_9",
+    "question": "Do your products come with a warranty?",
+    "answer": "Most products include a manufacturer warranty. Warranty duration varies by product and is listed on the product page."
+  },
+  {
+    "id": "faq_10",
+    "question": "Can I exchange a product instead of returning it?",
+    "answer": "Yes, eligible products can be exchanged within 14 days of delivery, subject to stock availability."
+  },
+  {
+    "id": "faq_11",
+    "question": "Are there any shipping charges?",
+    "answer": "Shipping is free for orders above ₹999. Orders below this amount may incur a nominal shipping fee."
+  },
+  {
+    "id": "faq_12",
+    "question": "How can I contact customer support?",
+    "answer": "You can contact our customer support team via email, phone, or live chat available on our website."
+  },
+  {
+    "id": "faq_13",
+    "question": "Can I change my delivery address after placing an order?",
+    "answer": "Yes, you can update your delivery address before the order is shipped by contacting customer support."
+  },
+  {
+    "id": "faq_14",
+    "question": "Do you offer cash on delivery (COD)?",
+    "answer": "Yes, cash on delivery is available for selected locations and eligible products."
+  },
+  {
+    "id": "faq_15",
+    "question": "What happens if my package is delayed?",
+    "answer": "If your package is delayed beyond the estimated delivery date, please contact our support team for assistance and status updates."
+  }
+]

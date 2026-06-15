@@ -1,0 +1,82 @@
+[
+  {
+    "id": "prod_1",
+    "name": "Samsung Galaxy A55",
+    "category": "Smartphone",
+    "price": 18500,
+    "specs": "6.6 inch AMOLED, 120Hz, 8GB RAM, 128GB Storage, 50MP Camera",
+    "warranty": "1 Year Manufacturer Warranty"
+  },
+  {
+    "id": "prod_2",
+    "name": "Redmi Note 13",
+    "category": "Smartphone",
+    "price": 16000,
+    "specs": "6.67 inch AMOLED, 120Hz, 8GB RAM, 256GB Storage, 108MP Camera",
+    "warranty": "1 Year Manufacturer Warranty"
+  },
+  {
+    "id": "prod_3",
+    "name": "Samsung TV Decoder Pro",
+    "category": "Accessory",
+    "price": 3500,
+    "specs": "4K Output, HDMI 2.1, 1GB RAM",
+    "warranty": "6 Months Manufacturer Warranty"
+  },
+    {
+    "id": "prod_4",
+    "name": "iPhone 15",
+    "category": "Smartphone",
+    "price": 65000,
+    "specs": "6.1 inch Super Retina XDR, A16 Bionic, 128GB Storage, 48MP Camera",
+    "warranty": "1 Year Apple Warranty"
+  },
+  {
+    "id": "prod_5",
+    "name": "OnePlus 12R",
+    "category": "Smartphone",
+    "price": 42000,
+    "specs": "6.78 inch AMOLED, 120Hz, 16GB RAM, 256GB Storage, 50MP Camera",
+    "warranty": "1 Year Manufacturer Warranty"
+  },
+  {
+    "id": "prod_6",
+    "name": "Sony WH-1000XM5",
+    "category": "Accessory",
+    "price": 28000,
+    "specs": "Wireless Noise Cancelling Headphones, 30 Hours Battery Life",
+    "warranty": "1 Year Manufacturer Warranty"
+  },
+  {
+    "id": "prod_7",
+    "name": "Samsung Galaxy Watch 7",
+    "category": "Wearable",
+    "price": 22000,
+    "specs": "1.5 inch AMOLED Display, GPS, Heart Rate Monitor",
+    "warranty": "1 Year Manufacturer Warranty"
+  },
+  {
+    "id": "prod_8",
+    "name": "Apple AirPods Pro 2",
+    "category": "Accessory",
+    "price": 24000,
+    "specs": "Active Noise Cancellation, Spatial Audio, USB-C Charging",
+    "warranty": "1 Year Apple Warranty"
+  },
+  {
+    "id": "prod_9",
+    "name": "Dell Inspiron 15",
+    "category": "Laptop",
+    "price": 55000,
+    "specs": "Intel Core i5, 16GB RAM, 512GB SSD, 15.6 inch FHD",
+    "warranty": "1 Year Manufacturer Warranty"
+  },
+  {
+    "id": "prod_10",
+    "name": "Samsung Smart TV 55",
+    "category": "Television",
+    "price": 48000,
+    "specs": "55 inch 4K UHD, HDR10+, Smart TV, Wi-Fi",
+    "warranty": "2 Years Manufacturer Warranty"
+  }
+]
